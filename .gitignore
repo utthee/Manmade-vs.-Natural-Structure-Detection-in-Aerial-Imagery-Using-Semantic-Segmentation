@@ -1,0 +1,23 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+
+# Data 
+data/
+
+# Model checkpoints - share via GitHub Releases instead
+*.pth
+
+# Generated outputs
+outputs/
+
+# Google Earth screenshots and demo samples (imagery license)
+samples_ph/
+samples_demo/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
