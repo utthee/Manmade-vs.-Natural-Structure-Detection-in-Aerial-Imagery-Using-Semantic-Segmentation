@@ -1,0 +1,1 @@
+# Manmade-vs.-Natural-Structure-Detection-in-Aerial-Imagery-Using-Semantic-Segmentation
